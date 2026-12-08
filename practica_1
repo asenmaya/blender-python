@@ -6,10 +6,12 @@ limite = 5000
 
 caras = len(obj.data.polygons)
 caras_dif = limite - caras
-caras_print = print(f"Hay {caras} de {limite} caras.")
 
 obj.name = "SM_" + obj.name
 
-obj.dimensions.z = obj.dimensions.z / 2
+print(f"El objeto {obj.name} tiene {caras} de {limite} caras.")
+print(f"Diferencia de caras: {caras_dif}")
+
+obj.location.z = obj.dimensions.z / 2
 
 print(obj.name)
